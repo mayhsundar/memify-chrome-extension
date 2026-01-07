@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=450, initial-scale=1.0">
+    <title>Memify - Your Daily Dose of Laughter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./../style/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-face-laugh-beam"></i>
+                    Memify
+                </h1>
+                <div class="header-actions">
+                    <button class="icon-btn" id="viewFavorites" title="View Favorites">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge" id="favoritesCount">0</span>
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+            <p class="subtitle">Your daily dose of laughter</p>
+        </header>
+
+        <!-- Category Selector -->
+        <div class="category-selector">
+            <label for="categorySelect" class="sr-only">Select meme category</label>
+            <select id="categorySelect" class="category-select">
+                <option value="memes">Random Memes</option>
+                <option value="dankmemes">Dank Memes</option>
+                <option value="wholesomememes">Wholesome Memes</option>
+                <option value="me_irl">Me IRL</option>
+                <option value="funny">Funny</option>
+            </select>
+        </div>
+
+        <!-- Meme Display Area -->
+        <div class="meme-container">
+            <div class="loading-spinner" id="loadingSpinner">
+                <div class="spinner"></div>
+                <p>Loading hilarious content...</p>
+            </div>
+
+            <div class="meme-content" id="memeContent" style="display: none;">
+                <img id="memeImage" src="" alt="Meme" class="meme-image">
+                <h3 id="memeTitle" class="meme-title"></h3>
+            </div>
+
+            <div class="error-container" id="errorContainer" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p id="errorMessage">Oops! Something went wrong.</p>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn btn-primary" id="getNewMeme">
+                <i class="fas fa-rotate"></i>
+                New Meme
+            </button>
+            <button class="btn btn-secondary" id="saveMeme" title="Save to favorites">
+                <i class="far fa-heart"></i>
+            </button>
+            <button class="btn btn-secondary" id="shareMeme" title="Share this meme">
+                <i class="fas fa-share-nodes"></i>
+            </button>
+        </div>
+
+        <!-- Favorites Section -->
+        <div class="favorites-section" id="favoritesSection" style="display: none;">
+            <div class="favorites-header">
+                <h3>
+                    <i class="fas fa-heart"></i>
+                    Your Favorites
+                </h3>
+                <button class="btn-close" id="closeFavorites">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="favorites-grid" id="favoritesGrid">
+                <p class="empty-state">No favorites yet! Start saving memes you love.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox for enlarged image view -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="lightboxImage" src="" alt="Enlarged meme">
+        </div>
+    </div>
+
+    <script src="./../scripts/scripts.js"></script>
+</body>
+
+</html>
