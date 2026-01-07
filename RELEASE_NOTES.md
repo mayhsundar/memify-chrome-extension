@@ -206,7 +206,7 @@ Our design principles for 2.0.0:
 
 ### Method 1: From Source (Available Now)
 ```bash
-git clone https://github.com/YOUR-USERNAME/memify.git
+git clone https://github.com/mayhsundar/memify-chrome-extension.git
 # Load unpacked in chrome://extensions/
 ```
 

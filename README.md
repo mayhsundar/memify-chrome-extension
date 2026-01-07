@@ -78,7 +78,7 @@ Optimized 450x600px popup that looks great and fits everything without scrolling
 
 1. **Download the Extension**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/memify.git
+   git clone https://github.com/mayhsundar/memify-chrome-extension.git
    # or download and extract the ZIP file
    ```
 
@@ -212,7 +212,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have suggestions:
 
-1. Check existing [GitHub Issues](https://github.com/YOUR-USERNAME/memify/issues)
+1. Check existing [GitHub Issues](https://github.com/mayhsundar/memify-chrome-extension/issues)
 2. Create a new issue with details
 3. Try disabling and re-enabling the extension
 4. Reload the extension from `chrome://extensions/`
